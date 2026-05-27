@@ -1,0 +1,6 @@
+#ntp-footer,
+#customization-menu,
+.customize-chrome-button,
+ntp-app::part(footer) {
+  display: none !important;
+}
